@@ -1,0 +1,2428 @@
+/* =====================================
+   ZION COMMUNITY SCHOOL
+   MAIN STYLESHEET
+===================================== */
+
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+/* GENERAL SETTINGS */
+
+:root {
+    --primary: #102b50;
+    --secondary: #d5a33d;
+    --light: #ffffff;
+    --dark: #172337;
+    --grey: #64748b;
+    --background: #f5f7fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+    line-height: 1.7;
+    background: var(--light);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.25;
+}
+
+
+/* =====================================
+   HEADER AND NAVIGATION
+===================================== */
+
+.header {
+    background: var(--light);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.nav-container {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-text h2 {
+    color: var(--primary);
+    font-size: 17px;
+}
+
+.logo-text p {
+    font-size: 12px;
+    color: var(--secondary);
+    font-weight: 700;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar a {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--primary);
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--secondary);
+}
+
+.navbar .nav-btn {
+    background: var(--secondary);
+    color: white;
+    padding: 11px 19px;
+    border-radius: 5px;
+}
+
+.navbar .nav-btn:hover {
+    background: var(--primary);
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--primary);
+    cursor: pointer;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url('assets/images/teacher-learner.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: var(--secondary);
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    margin-bottom: 22px;
+    max-width: 800px;
+}
+
+.hero-subtitle {
+    color: #f1c66e;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-description {
+    color: #e4eaf1;
+    max-width: 600px;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--secondary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: white;
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: var(--primary);
+}
+
+.school-motto {
+    margin-top: 55px;
+}
+/* ZION INFANTS ACADEMY SECTION */
+.infants-section {
+    padding: 80px 8%;
+    background: #f5f8fc;
+}
+
+.infants-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.infants-image {
+    flex: 1;
+}
+
+.infants-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.infants-content {
+    flex: 1;
+}
+
+.section-label {
+    color: #d4a017;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.infants-content h2 {
+    color: #17365d;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.infants-content p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.infants-btn {
+    display: inline-block;
+    background: #17365d;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.infants-btn:hover {
+    background: #d4a017;
+    color: #17365d;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .infants-section {
+        padding: 50px 6%;
+    }
+
+    .infants-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .infants-image img {
+        height: 260px;
+    }
+
+    .infants-content h2 {
+        font-size: 27px;
+    }
+}
+/* CONTACT SECTION */
+.contact-section {
+    padding: 80px 8%;
+    background: #f5f7fa;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contact-heading h2 {
+    font-size: 32px;
+    color: var(--primary);
+    margin: 15px 0;
+}
+
+.contact-heading p {
+    color: #666;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 35px;
+}
+
+.contact-details,
+.contact-form {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.contact-details h3,
+.contact-form h3 {
+    color: var(--primary);
+    margin-bottom: 25px;
+}
+
+.contact-item {
+    margin-bottom: 25px;
+}
+
+.contact-item h4 {
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--primary);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background: var(--primary);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: var(--secondary);
+}
+
+/* CONTACT MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 60px 5%;
+    }
+
+    .contact-heading h2 {
+        font-size: 26px;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-details,
+    .contact-form {
+        padding: 25px;
+    }
+}
+/* ==============================
+   ADMISSIONS SECTION
+================================ */
+
+.admissions-section {
+    padding: 80px 8%;
+    background: #f4f7fb;
+}
+
+.admissions-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ADMISSIONS HEADING */
+
+.admissions-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.admissions-heading h2 {
+    color: var(--primary);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.admissions-heading p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* INFORMATION AND FORM LAYOUT */
+
+.admissions-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: start;
+}
+
+/* ADMISSIONS INFORMATION */
+
+.admissions-info {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.admissions-info h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.admissions-info h4 {
+    color: var(--primary);
+    font-size: 18px;
+    margin: 25px 0 10px;
+}
+
+.admissions-info p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* ONLINE ADMISSION FORM */
+
+.admissions-form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.admissions-form h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* FORM GROUPS */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+.admission-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admission-btn:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .admissions-section {
+        padding: 55px 6%;
+    }
+
+    .admissions-heading h2 {
+        font-size: 27px;
+    }
+
+    .admissions-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .admissions-info,
+    .admissions-form {
+        padding: 25px;
+    }
+}
+/* ==============================
+   ADMISSIONS SECTION
+================================ */
+
+.admissions-section {
+    padding: 80px 8%;
+    background: #f4f7fb;
+}
+
+.admissions-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ADMISSIONS HEADING */
+
+.admissions-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.admissions-heading h2 {
+    color: var(--primary);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.admissions-heading p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* INFORMATION AND FORM LAYOUT */
+
+.admissions-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: start;
+}
+
+/* ADMISSIONS INFORMATION */
+
+.admissions-info {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.admissions-info h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.admissions-info h4 {
+    color: var(--primary);
+    font-size: 18px;
+    margin: 25px 0 10px;
+}
+
+.admissions-info p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* ONLINE ADMISSION FORM */
+
+.admissions-form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.admissions-form h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* FORM GROUPS */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+.admission-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admission-btn:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .admissions-section {
+        padding: 55px 6%;
+    }
+
+    .admissions-heading h2 {
+        font-size: 27px;
+    }
+
+    .admissions-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .admissions-info,
+    .admissions-form {
+        padding: 25px;
+    }
+}
+/* ==============================
+   ADMISSIONS SECTION
+================================ */
+
+.admissions-section {
+    padding: 80px 8%;
+    background: #f4f7fb;
+}
+
+.admissions-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ADMISSIONS HEADING */
+
+.admissions-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.admissions-heading h2 {
+    color: var(--primary);
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.admissions-heading p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* INFORMATION AND FORM LAYOUT */
+
+.admissions-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: start;
+}
+
+/* ADMISSIONS INFORMATION */
+
+.admissions-info {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.admissions-info h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.admissions-info h4 {
+    color: var(--primary);
+    font-size: 18px;
+    margin: 25px 0 10px;
+}
+
+.admissions-info p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* ONLINE ADMISSION FORM */
+
+.admissions-form {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.admissions-form h3 {
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* FORM GROUPS */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+.admission-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admission-btn:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .admissions-section {
+        padding: 55px 6%;
+    }
+
+    .admissions-heading h2 {
+        font-size: 27px;
+    }
+
+    .admissions-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .admissions-info,
+    .admissions-form {
+        padding: 25px;
+    }
+}
+/* ============================= */
+/* GALLERY AND SCHOOL EVENTS */
+/* ============================= */
+
+.gallery-section {
+    padding: 90px 8%;
+    background: #f5f8fc;
+}
+
+.gallery-container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.gallery-heading .section-label {
+    color: #d4a017;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.gallery-heading h2 {
+    color: #17365d;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.gallery-heading p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.13);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-caption {
+    padding: 22px;
+}
+
+.gallery-caption h3 {
+    color: #17365d;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.gallery-caption p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .gallery-section {
+        padding: 65px 6%;
+    }
+
+    .gallery-heading h2 {
+        font-size: 28px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .gallery-item img {
+        height: 240px;
+    }
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .gallery-heading h2 {
+        font-size: 25px;
+    }
+
+    .gallery-heading p {
+        font-size: 14px;
+    }
+
+    .gallery-item img {
+        height: 210px;
+    }
+
+    .gallery-caption {
+        padding: 18px;
+    }
+}
+/* ================================
+   ACADEMICS SECTION
+================================ */
+
+.academics-section {
+    padding: 80px 7%;
+    background: #f5f8f6;
+}
+
+/* SECTION HEADING */
+
+.academics-section .section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.section-subtitle {
+    color: #159447;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.academics-section .section-heading h2 {
+    font-size: 36px;
+    color: #173d2b;
+    margin: 12px 0;
+}
+
+.academics-section .section-heading p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ACADEMIC CARDS */
+
+.academics-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.academic-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.academic-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.academic-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.academic-card-text {
+    padding: 25px;
+}
+
+.academic-card-text h3 {
+    color: #174b30;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.academic-card-text p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* CLASSES INFORMATION */
+
+.classes-information {
+    max-width: 900px;
+    margin: 55px auto 0;
+    padding: 35px 25px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.classes-information h3 {
+    color: #174b30;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.classes-information p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.fees-link {
+    display: inline-block;
+    background: #159447;
+    color: #ffffff;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.fees-link:hover {
+    background: #106d34;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .academics-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .academics-section {
+        padding: 60px 5%;
+    }
+
+    .academics-section .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .academics-content {
+        grid-template-columns: 1fr;
+    }
+
+    .academic-card img {
+        height: 210px;
+    }
+
+    .classes-information {
+        padding: 28px 18px;
+    }
+}
+/* OUR VALUES SECTION */
+.values {
+    background: #f4f7fc;
+    padding: 85px 0;
+}
+
+.values .section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.values .section-label {
+
+    color: #d4a017;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.values .section-heading h2 {
+    color: #102b50;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.values .section-heading p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.value-card {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    border-bottom: 4px solid #d4a017;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 28px rgba(16, 43, 80, 0.12);
+}
+
+.value-card h3 {
+    color: #102b50;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.value-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 992px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 576px) {
+    .values {
+        padding: 60px 0;
+    }
+
+    .values .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .value-card {
+        padding: 30px 20px;
+    }
+}
+@media (max-width: 900px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 5% 20px;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .navbar a {
+        padding: 12px 0;
+        font-size: 15px;
+    }
+
+    .navbar .nav-btn {
+        text-align: center;
+        margin-top: 8px;
+    }
+}
+/* =====================================
+   SCHOOL FEES PAGE
+===================================== */
+
+/* PAGE INTRODUCTION */
+
+.page-header {
+    background: linear-gradient(
+        90deg,
+        #102b50,
+        #244b78
+    );
+    color: white;
+    padding: 75px 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.page-header p {
+    max-width: 700px;
+    margin: auto;
+    color: #e5eaf1;
+    font-size: 16px;
+}
+
+
+/* GENERAL FEES SECTIONS */
+
+.fees-section,
+.uniform-section,
+.transport-section,
+.requirements-section,
+.boarding-section {
+    padding: 75px 0;
+}
+
+.fees-section,
+.transport-section,
+.boarding-section {
+    background: #f5f7fa;
+}
+
+.fees-heading,
+.uniform-section,
+.requirements-section,
+.boarding-section {
+    text-align: center;
+}
+
+.fees-heading h2,
+.uniform-section h2,
+.transport-section h2,
+.requirements-section h2,
+.boarding-section h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.fees-heading p,
+.uniform-section > .container > p,
+.transport-section > .container > p,
+.requirements-section > .container > p,
+.boarding-section > .container > p {
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+
+/* FEES TABLE */
+
+.fees-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.fees-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.fees-table th {
+    background: var(--primary);
+    color: white;
+    padding: 17px;
+}
+
+.fees-table td {
+    padding: 17px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #475569;
+}
+
+.fees-table tr:last-child td {
+    border-bottom: none;
+}
+
+.fees-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+
+/* ADDITIONAL FEES NOTE */
+
+.fees-note {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-left: 4px solid var(--secondary);
+    border-radius: 7px;
+    text-align: left;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.fees-note h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.fees-note ul {
+    padding-left: 20px;
+}
+
+.fees-note li,
+.fees-note p {
+    margin-bottom: 8px;
+    color: #475569;
+}
+
+
+/* UNIFORM CARDS */
+
+.fees-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.fees-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    border-bottom: 4px solid var(--secondary);
+    transition: 0.3s;
+}
+
+.fees-card:hover {
+    transform: translateY(-6px);
+}
+
+.fees-card h3 {
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.fees-price {
+    color: #b88624;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+
+/* SCHOOL REQUIREMENTS */
+
+.requirements-list {
+    max-width: 900px;
+    margin: 35px auto;
+    text-align: left;
+}
+
+.requirement-item {
+    background: white;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.requirement-item summary {
+    padding: 20px;
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--primary);
+    background: white;
+    list-style-position: inside;
+}
+
+.requirement-item summary:hover {
+    background: #f5f7fa;
+}
+
+.requirement-item[open] summary {
+    background: var(--primary);
+    color: white;
+}
+
+.requirement-item ul {
+    padding: 20px 45px;
+    color: #475569;
+}
+
+.requirement-item li {
+    margin-bottom: 9px;
+    line-height: 1.7;
+}
+
+.requirement-item ul ul {
+    padding: 10px 25px;
+}
+
+.requirement-note {
+    max-width: 900px;
+    margin: 25px auto 0;
+    color: #475569;
+    background: #fff8e8;
+    padding: 20px;
+    border-radius: 7px;
+    text-align: left;
+}
+
+
+/* FEES CONTACT SECTION */
+
+.fees-contact {
+    background: var(--primary);
+    color: white;
+    padding: 70px 0;
+    text-align: center;
+}
+
+.fees-contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.fees-contact p {
+    max-width: 700px;
+    margin: 12px auto;
+    color: #e5eaf1;
+}
+
+.fees-contact a:not(.btn) {
+    color: #f1c66e;
+    font-weight: 700;
+}
+
+.fees-contact .btn {
+    display: inline-block;
+    background: var(--secondary);
+    color: white;
+    margin: 20px 8px 0;
+}
+
+.fees-contact .btn:hover {
+    background: white;
+    color: var(--primary);
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #091b32;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 14px;
+}
+
+
+/* SCHOOL FEES MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .page-header {
+        padding: 55px 0;
+    }
+
+    .page-header h1 {
+        font-size: 30px;
+    }
+
+    .page-header p {
+        font-size: 14px;
+    }
+
+    .fees-section,
+    .uniform-section,
+    .transport-section,
+    .requirements-section,
+    .boarding-section {
+        padding: 55px 0;
+    }
+
+    .fees-heading h2,
+    .uniform-section h2,
+    .transport-section h2,
+    .requirements-section h2,
+    .boarding-section h2 {
+        font-size: 26px;
+    }
+
+    .fees-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .fees-card {
+        padding: 28px 20px;
+    }
+
+    .fees-table {
+        min-width: 550px;
+    }
+
+    .requirement-item summary {
+        padding: 16px;
+        font-size: 14px;
+    }
+
+    .requirement-item ul {
+        padding: 18px 35px;
+        font-size: 14px;
+    }
+
+    .fees-contact h2 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .page-header h1 {
+        font-size: 26px;
+    }
+
+    .fees-contact .btn {
+        display: block;
+        margin: 15px auto;
+        max-width: 230px;
+    }
+}
+/* ===== ADMISSIONS PAGE ===== */
+
+.admissions-page {
+    background: #f5f7fa;
+    min-height: 100vh;
+}
+
+.admissions-hero {
+    background: #102b50;
+    color: #ffffff;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.admissions-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.admissions-hero p {
+    font-size: 16px;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.admissions-container {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.admissions-form {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.admissions-form h2 {
+    color: #102b50;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+.admissions-form .form-intro {
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #102b50;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dce5;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: 'DM Sans', sans-serif;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #d5a33d;
+}
+
+.admissions-submit {
+    background: #d5a33d;
+    color: #102b50;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+}
+
+.admissions-submit:hover {
+    background: #c18d27;
+}
+
+@media (max-width: 600px) {
+    .admissions-hero {
+        padding: 45px 18px;
+    }
+
+    .admissions-hero h1 {
+        font-size: 29px;
+    }
+
+    .admissions-form {
+        padding: 23px 18px;
+    }
+}
+/* ADMIN DASHBOARD TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.table-container table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.table-container th,
+.table-container td {
+    border: 1px solid #d5d5d5;
+    padding: 14px;
+    text-align: left;
+}
+
+.table-container th {
+    background-color: #102b50;
+    color: #ffffff;
+}
+
+.table-container td {
+    color: #333333;
+}
+
+.table-container tr:nth-child(even) {
+    background-color: #f2f5f9;
+}
+
+.table-container tr:hover {
+    background-color: #e8eef5;
+}
+/* =====================================
+   ZION COMMUNITY SCHOOL
+   ADMIN DASHBOARD DESIGN
+===================================== */
+
+.admin-page {
+    background: #f4f6fa;
+    color: #263445;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.admin-header {
+    background: #102b50;
+    color: white;
+    padding: 25px 6%;
+    border-bottom: 4px solid #d5a33d;
+}
+
+.admin-header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.admin-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.admin-header p {
+    color: #dce5f0;
+    font-size: 14px;
+}
+
+.admin-label {
+    background: #d5a33d;
+    color: #102b50;
+    padding: 9px 17px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* MAIN CONTAINER */
+
+.admin-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 35px auto;
+}
+
+/* WELCOME SECTION */
+
+.admin-welcome {
+    margin-bottom: 30px;
+}
+
+.admin-welcome h2 {
+    font-size: 25px;
+    color: #102b50;
+    margin-bottom: 8px;
+}
+
+.admin-welcome p {
+    color: #687587;
+    font-size: 15px;
+}
+
+/* SUMMARY CARDS */
+
+.admin-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.admin-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    border-left: 5px solid #d5a33d;
+    transition: transform 0.3s ease;
+}
+
+.admin-card:hover {
+    transform: translateY(-4px);
+}
+
+.card-icon {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.admin-card h3 {
+    color: #687587;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.admin-card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #102b50;
+}
+
+.pending-card {
+    border-left-color: #e5a000;
+}
+
+.approved-card {
+    border-left-color: #239b68;
+}
+
+/* APPLICATIONS SECTION */
+
+.admin-applications {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.applications-heading {
+    margin-bottom: 22px;
+}
+
+.applications-heading h2 {
+    color: #102b50;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.applications-heading p {
+    color: #687587;
+    font-size: 14px;
+}
+
+/* APPLICATION TABLE */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border: 1px solid #dce2e9;
+    border-radius: 7px;
+}
+
+.table-container table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    background: white;
+}
+
+.table-container th,
+.table-container td {
+    border-bottom: 1px solid #e1e6ed;
+    padding: 16px 14px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.table-container th {
+    background: #102b50;
+    color: white;
+    font-weight: 600;
+}
+
+.table-container td {
+    color: #344054;
+}
+
+.table-container tr:nth-child(even) {
+    background: #f5f7fa;
+}
+
+.table-container tbody tr:hover {
+    background: #edf2f8;
+}
+
+/* FOOTER */
+
+.admin-footer {
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 35px;
+    border-top: 1px solid #dce2e9;
+    color: #788495;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .admin-header {
+        padding: 20px;
+    }
+
+    .admin-header h1 {
+        font-size: 21px;
+    }
+
+    .admin-header-content {
+        align-items: flex-start;
+    }
+
+    .admin-label {
+        font-size: 10px;
+        padding: 7px 10px;
+    }
+
+    .admin-container {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .admin-summary {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .admin-card {
+        padding: 20px;
+    }
+
+    .admin-applications {
+        padding: 15px;
+    }
+
+    .admin-welcome h2 {
+        font-size: 22px;
+    }
+}
+/* =====================================
+   ZION COMMUNITY SCHOOL
+   ADMIN LOGIN DESIGN
+===================================== */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+    background: linear-gradient(135deg, #102b50, #1d416d);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 440px;
+    background: #ffffff;
+    padding: 40px 35px;
+    border-radius: 16px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.login-logo {
+    margin-bottom: 15px;
+}
+
+.login-logo img {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.login-container h1 {
+    color: #102b50;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    color: #d5a33d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.login-divider {
+    width: 55px;
+    height: 3px;
+    background: #d5a33d;
+    margin: 22px auto;
+    border-radius: 5px;
+}
+
+.login-container h2 {
+    color: #102b50;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-description {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+.login-input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.login-input-group label {
+    display: block;
+    color: #102b50;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.login-input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce1e8;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.login-input-group input:focus {
+    border-color: #d5a33d;
+    box-shadow: 0 0 0 3px rgba(213, 163, 61, 0.15);
+}
+
+.login-button {
+    width: 100%;
+    padding: 15px;
+    background: #102b50;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-button:hover {
+    background: #d5a33d;
+    color: #102b50;
+}
+
+.login-message {
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.login-footer {
+    border-top: 1px solid #eeeeee;
+    margin-top: 30px;
+    padding-top: 18px;
+}
+
+.login-footer p {
+    color: #102b50;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.login-footer span {
+    color: #999999;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 32px 22px;
+    }
+
+    .login-container h1 {
+        font-size: 18px;
+    }
+
+    .login-container h2 {
+        font-size: 23px;
+    }
+}
+/* =========================
+   ZION SCHOOL FOOTER
+========================= */
+
+.zion-footer {
+    background: #102b4e;
+    color: #ffffff;
+    padding: 65px 8% 0;
+    margin-top: 0;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 40px;
+    max-width: 1250px;
+    margin: auto;
+    padding-bottom: 45px;
+}
+
+.footer-column h3 {
+    font-size: 19px;
+    margin-bottom: 22px;
+    color: #f5c542;
+}
+
+.footer-about p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #d5deeb;
+    margin-top: 20px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: white;
+    padding: 4px;
+}
+
+.footer-logo h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #ffffff;
+}
+
+.footer-logo span {
+    color: #f5c542;
+    font-size: 13px;
+    font-style: italic;
+}
+
+
+/* FOOTER LINKS */
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 13px;
+}
+
+.footer-column ul li a,
+.footer-contact a {
+    color: #d5deeb;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.footer-column ul li a:hover,
+.footer-contact a:hover {
+    color: #f5c542;
+    padding-left: 5px;
+}
+
+
+/* CONTACT INFORMATION */
+
+.footer-contact p {
+    color: #d5deeb;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 17px;
+}
+
+.footer-contact strong {
+    color: #ffffff;
+}
+
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.footer-bottom p {
+    color: #d5deeb;
+    font-size: 13px;
+}
+
+.back-to-top {
+    color: #f5c542;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    color: white;
+}
+
+
+/* RESPONSIVE FOOTER */
+
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .zion-footer {
+        padding: 45px 7% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-logo h3 {
+        font-size: 14px;
+    }
+
+}

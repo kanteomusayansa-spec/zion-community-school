@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Zion Community School Administration Dashboard">
+
+    <title>Admin Dashboard | Zion Community School</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-page">
+
+    <header class="admin-header">
+        <div class="admin-header-content">
+            <div>
+                <h1>Zion Community School</h1>
+                <p>Administration Dashboard</p>
+            </div>
+
+            <span class="admin-label">ADMIN PANEL</span>
+            <button id="logoutBtn" class="admin-logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <main class="admin-container">
+
+        <section class="admin-welcome">
+            <h2>Admissions Management</h2>
+            <p>Welcome to the school admissions management area.</p>
+        </section>
+
+        <section class="admin-summary">
+
+            <div class="admin-card total-card">
+                <div class="card-icon">📋</div>
+                <h3>Total Applications</h3>
+                <p id="totalApplications">0</p>
+            </div>
+
+            <div class="admin-card pending-card">
+                <div class="card-icon">⏳</div>
+                <h3>Pending Applications</h3>
+                <p id="pendingApplications">0</p>
+            </div>
+
+            <div class="admin-card approved-card">
+                <div class="card-icon">✓</div>
+                <h3>Approved Applications</h3>
+                <p id="approvedApplications">0</p>
+            </div>
+
+        </section>
+
+        <section class="admin-applications">
+
+            <div class="applications-heading">
+                <h2>Admission Applications</h2>
+                <p>View and manage submitted learner applications.</p>
+            </div>
+
+            <div class="table-container">
+
+                <table id="admissionsTable">
+                    <thead>
+                        <tr>
+                            <th>Application ID</th>
+                            <th>Learner's Name</th>
+                            <th>Date of Birth</th>
+                            <th>Gender</th>
+                            <th>Class</th>
+                            <th>Previous School</th>
+                            <th>Parent's Name</th>
+                            <th>Parent's Contact</th>
+                            <th>Place of residence</th>
+                            <th>Relationship</th>
+                            <th>Application Date</th>
+                            <th>Additional information</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="applicationsTable">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+        <!-- CONTACT MESSAGES MANAGEMENT -->
+
+ <section class="admin-applications">
+
+    <div class="applications-heading">
+        <h2>Contact Messages</h2>
+        <p>View messages submitted through the school website.</p>
+    </div>
+
+    <div class="table-container">
+
+        <table id="contactMessagesTable">
+
+            <thead>
+                <tr>
+                    <th>Message ID</th>
+                    <th>Sender's Name</th>
+                    <th>Email Address</th>
+                    <th>Subject</th>
+                    <th>Message</th>
+                    <th>Date Received</th>
+                </tr>
+            </thead>
+
+            <tbody id="contactMessagesBody">
+            </tbody>
+
+        </table>
+
+    </div>
+
+ </section>
+
+        <footer class="admin-footer">
+            <p>© 2026 Zion Community School. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+    <script
+    src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    
+    <script src="admin.js"></script>
+
+</body>
+</html>
